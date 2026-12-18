@@ -1,0 +1,7 @@
+'FermatStudy.FullPairs.two_five_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.FullPairs.two_six_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.FullPairs.two_seven_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.FullPairs.two_eight_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.FullPairs.two_nine_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.FullPairs.two_ten_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FullPairsPlus

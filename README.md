@@ -6,6 +6,23 @@
 
 [Proof of Theorem B(b)](THEOREM_B.md) · [Final Lean statements](Eleven.lean) · [Checked assumptions](Axioms.txt) · [Verification record](Verification.json)
 
+## Weak Campana sums on main
+
+Let $J,A,C$ be positive pairwise coprime integers, one equal to the sum of the other two. In signature $(2,u,v)$ every prime dividing an entry occurs there to multiplicity at least $2,u,v$, respectively. The unit is allowed. The following strict bounds apply to $M=\max(J,A,C)$, whichever entry is the sum.
+
+| Signature | Bound | Theorem in `FermatStudy.FullPairs` |
+| --- | --- | --- |
+| (2,5,6) | $M<2^{1841}$ | `two_five_six` |
+| (2,6,6) | $M<2^{166}$ | `two_six_six` |
+| (2,7,7) | $M<2^{130}$ | `two_seven_seven` |
+| (2,8,8) | $M<2^{113}$ | `two_eight_eight` |
+| (2,9,9) | $M<2^{104}$ | `two_nine_nine` |
+| (2,10,10) | $M<2^{98}$ | `two_ten_ten` |
+
+[Lean proof](FullPairsPlus.lean) · [How the two orientations interact](FULL_PAIRS.md) · [Axiom and replay log](FullPairsCheck.txt) · [General hyperbolic bounds](https://github.com/sapinedamo/Witt_ABC_Lean)
+
+These are height bounds. They leave a finite search and do not classify the solutions. The proof uses the two square roots from Theorem B(b) and OpenAI's proved cyclic comparison. It has no Gaussian comparison hypothesis. The six results are additions on `main`. The v0.2.0 archive and DOI above identify the earlier Theorem B(b) release.
+
 ## How the proof reaches exponent 11
 
 1. **Use both square roots.** The previous uniform proof from exponent 32 used a single active flag. In v0.2.0, put $A=a^n$, $C=b^n$ and $J=a^n\pm b^n$. Choose signed entries $X,Y$ with $|X|=A$, $|Y|=J$, $Y-X=C$, and take $x^2=X$, $y^2=Y$. Both roots of $(y+x)/(y-x)$ enter the same average. At primes dividing $A$, one root sees OpenAI's short flag and the other its long flag. Their inverses complete a Galois envelope of at most four ratios. [Frame and local proof](THEOREM_B.md#height-estimate-for-a-primitive-triple)

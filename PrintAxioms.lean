@@ -1,3 +1,4 @@
+import FullPairsPlus
 import Eleven
 import Results
 
@@ -43,3 +44,10 @@ import Results
 #print axioms FermatStudy.simple_power_sums_eleven
 #print axioms FermatStudy.theorem_B_b
 #print axioms FermatStudy.paper_theorem_B_b
+
+#print axioms FermatStudy.FullPairs.two_five_six
+#print axioms FermatStudy.FullPairs.two_six_six
+#print axioms FermatStudy.FullPairs.two_seven_seven
+#print axioms FermatStudy.FullPairs.two_eight_eight
+#print axioms FermatStudy.FullPairs.two_nine_nine
+#print axioms FermatStudy.FullPairs.two_ten_ten
