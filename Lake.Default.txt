@@ -1,42 +1,49 @@
-ℹ [5/19] Replayed Finite
+ℹ [5/34] Replayed Finite
 info: ../../Finite.lean:946:0: 'FermatCertificates.first_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Finite.lean:983:0: 'FermatCertificates.through_32' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [6/19] Replayed FiniteBinary
+ℹ [6/34] Replayed FiniteBinary
 info: ../../FiniteBinary.lean:608:0: 'FermatCertificates.simple_add' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FiniteBinary.lean:794:0: 'FermatCertificates.simple_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FiniteBinary.lean:824:0: 'FermatCertificates.small_add_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FiniteBinary.lean:825:0: 'FermatCertificates.small_sub_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [7/19] Replayed Applications
+ℹ [7/34] Replayed Applications
 info: ../../Applications.lean:92:0: 'FermatStudy.large_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Applications.lean:93:0: 'FermatStudy.binary_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Applications.lean:94:0: 'FermatStudy.fermat_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [8/19] Replayed FermatMain
+ℹ [8/34] Replayed FermatMain
 info: ../../FermatMain.lean:31:0: 'FermatStudy.cyclic_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FermatMain.lean:32:0: 'FermatStudy.fermat_has_simple_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FermatMain.lean:33:0: 'FermatStudy.no_powerful_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../FermatMain.lean:34:0: 'FermatStudy.binary_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9/19] Replayed SimplePart
+ℹ [9/34] Replayed SimplePart
 info: ../../SimplePart.lean:117:0: 'FermatStudy.simple_part_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [10/19] Replayed BinaryQuant
+ℹ [10/34] Replayed BinaryQuant
 info: ../../BinaryQuant.lean:39:0: 'FermatStudy.binary_quantitative_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [11/19] Replayed FermatWeight
+ℹ [11/34] Replayed FermatWeight
 info: ../../FermatWeight.lean:35:0: 'FermatStudy.F20_weight_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [12/19] Replayed TheoremA
+ℹ [12/34] Replayed TheoremA
 info: ../../TheoremA.lean:16:0: 'FermatStudy.paper_theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../TheoremA.lean:21:0: 'FermatStudy.F20_simple_part' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [14/19] Replayed PairFinite
+ℹ [14/34] Replayed PairFinite
 info: ../../PairFinite.lean:2412:0: 'FermatStudy.BoundedPairs.below' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [15/19] Replayed PowerSums
+ℹ [15/34] Replayed PowerSums
 info: ../../PowerSums.lean:23:0: 'FermatStudy.simple_power_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [16/19] Replayed TenFull
+ℹ [16/34] Replayed TenFull
 info: ../../TenFull.lean:33:0: 'FermatStudy.ten_full_bound_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [17/19] Replayed DyadicOrders
+ℹ [17/34] Replayed DyadicOrders
 info: ../../DyadicOrders.lean:84:0: 'FermatStudy.simple_fermat_order' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../DyadicOrders.lean:85:0: 'FermatStudy.unbounded_nonWieferich_of_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [18/19] Replayed Results
+ℹ [18/34] Replayed Results
 info: ../../Results.lean:14:0: 'FermatStudy.ten_full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Results.lean:27:0: 'FermatStudy.fermat_order_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Results.lean:28:0: 'FermatStudy.nonWieferich_in_dyadic_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Results.lean:85:0: 'FermatStudy.simple_mersenne_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ../../Results.lean:86:0: 'FermatStudy.nonWieferich_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (19 jobs).
+ℹ [22/34] Replayed TwinHeight
+info: ../../TwinHeight.lean:90:0: 'FermatStudy.Twin.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [32/34] Replayed ElevenFinite
+info: ../../ElevenFinite.lean:31839:0: 'FermatStudy.BoundedPairs.eleven_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/34] Replayed Eleven
+info: ../../Eleven.lean:86:0: 'FermatStudy.theorem_B_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../Eleven.lean:87:0: 'FermatStudy.paper_theorem_B_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (34 jobs).

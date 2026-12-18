@@ -38,3 +38,38 @@ FermatStudy.nonWieferich_in_dyadic_progression : ∀ (m N : ℕ),
 'FermatStudy.nonWieferich_in_dyadic_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FermatStudy.simple_mersenne_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FermatStudy.nonWieferich_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+FermatStudy.Twin.height : OAI.NumberTheory.Beal.Cyclic.Global OAI.NumberTheory.Beal.Cyclic.Shape.Local →
+  ∀ {A J C : ℕ},
+    OAI.NumberTheory.Beal.PrimitiveSum A J C →
+      OAI.NumberTheory.Beal.Full 11 A →
+        OAI.NumberTheory.Beal.Full 2 J →
+          OAI.NumberTheory.Beal.Full 11 C →
+            0.22447 * Real.log ↑A ≤ max (OAI.NumberTheory.Beal.logHt A J C / 6) 10 + 3.595
+@FermatStudy.simple_of_eleven_full : ∀ {A J C : ℕ},
+  OAI.NumberTheory.Beal.PrimitiveSum A J C →
+    OAI.NumberTheory.Beal.Full 11 A →
+      OAI.NumberTheory.Beal.Full 11 C → 2 ^ 93 ≤ A → C ≤ A → ∃ p, Nat.Prime p ∧ p ∣ J ∧ ¬p ^ 2 ∣ J
+@FermatStudy.simple_power_sums_eleven_large : ∀ {a b n : ℕ},
+  0 < b → b < a → a.Coprime b → 11 ≤ n → 2 ^ 93 ≤ a ^ n → FermatStudy.BoundedPairs.Both a b n
+FermatStudy.BoundedPairs.eleven_below : ∀ (a b n : ℕ),
+  0 < b → b < a → a.Coprime b → 11 ≤ n → n < 32 → a ^ n < 2 ^ 93 → FermatStudy.BoundedPairs.Both a b n
+@FermatStudy.simple_power_sums_eleven : ∀ {a b n : ℕ},
+  0 < b → b < a → a.Coprime b → 11 ≤ n → FermatStudy.BoundedPairs.Both a b n
+@FermatStudy.theorem_B_b : ∀ {a b n : ℕ},
+  0 < b →
+    b < a →
+      a.Coprime b →
+        11 ≤ n →
+          (∃ p, Nat.Prime p ∧ p ∣ a ^ n + b ^ n ∧ ¬p ^ 2 ∣ a ^ n + b ^ n) ∧
+            ∃ q, Nat.Prime q ∧ q ∣ a ^ n - b ^ n ∧ ¬q ^ 2 ∣ a ^ n - b ^ n
+@FermatStudy.paper_theorem_B_b : ∀ {a b n : ℕ},
+  0 < b →
+    b < a →
+      a.Coprime b → 11 ≤ n → ¬FermatCertificates.Powerful (a ^ n + b ^ n) ∧ ¬FermatCertificates.Powerful (a ^ n - b ^ n)
+'FermatStudy.Twin.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.simple_of_eleven_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.simple_power_sums_eleven_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.BoundedPairs.eleven_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.simple_power_sums_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.theorem_B_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.paper_theorem_B_b' depends on axioms: [propext, Classical.choice, Quot.sound]

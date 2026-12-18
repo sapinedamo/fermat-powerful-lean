@@ -2,7 +2,7 @@ import Lake
 open Lake DSL
 
 package fermatStudy where
-  version := v!"0.1.0"
+  version := v!"0.2.0"
   fixedToolchain := true
 
 require mathlib from git
@@ -16,5 +16,6 @@ lean_lib OAI where
 lean_lib FermatStudy where
   roots := #[`Results, `FermatMain, `TheoremA, `PowerSums, `TenFull, `SimplePart,
              `ShortFlag, `PowerfulBound, `Applications, `FermatWeight, `BinaryQuant,
-             `Finite, `FiniteBinary, `Modular, `PairPrimes, `PairFinite, `DyadicOrders]
+             `Finite, `FiniteBinary, `Modular, `PairPrimes, `PairFinite, `DyadicOrders,
+             `TwinActive, `TwinLocal, `TwinFrame, `TwinHeight, `ElevenCheck, `ElevenPrimePart0, `ElevenPrimePart1, `ElevenPrimePart2, `ElevenPrimePart3, `ElevenPrimePart4, `ElevenPrimePart5, `ElevenPrimePart6, `ElevenPrimes, `ElevenFinite, `Eleven]
   leanOptions := #[⟨`autoImplicit, false⟩]

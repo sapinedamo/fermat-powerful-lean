@@ -6,6 +6,17 @@
     "Applications",
     "BinaryQuant",
     "DyadicOrders",
+    "Eleven",
+    "ElevenCheck",
+    "ElevenFinite",
+    "ElevenPrimePart0",
+    "ElevenPrimePart1",
+    "ElevenPrimePart2",
+    "ElevenPrimePart3",
+    "ElevenPrimePart4",
+    "ElevenPrimePart5",
+    "ElevenPrimePart6",
+    "ElevenPrimes",
     "FermatMain",
     "FermatWeight",
     "Finite",
@@ -19,7 +30,11 @@
     "ShortFlag",
     "SimplePart",
     "TenFull",
-    "TheoremA"
+    "TheoremA",
+    "TwinActive",
+    "TwinFrame",
+    "TwinHeight",
+    "TwinLocal"
   ],
   "upstream_sources_verified_against_git": 805,
   "final_declarations": [
@@ -34,14 +49,41 @@
     "FermatStudy.fermat_order_nonWieferich",
     "FermatStudy.nonWieferich_in_dyadic_progression",
     "FermatStudy.simple_mersenne_nonWieferich",
-    "FermatStudy.nonWieferich_of_prime_order"
+    "FermatStudy.nonWieferich_of_prime_order",
+    "FermatStudy.Twin.height",
+    "FermatStudy.simple_of_eleven_full",
+    "FermatStudy.simple_power_sums_eleven_large",
+    "FermatStudy.BoundedPairs.eleven_below",
+    "FermatStudy.simple_power_sums_eleven",
+    "FermatStudy.theorem_B_b",
+    "FermatStudy.paper_theorem_B_b"
   ],
   "axioms_reported": [
     "Classical.choice",
     "Quot.sound",
     "propext"
   ],
-  "build_validation": "Lean source compilation, Lake build of study modules against the compiled inputs, and per-module leanchecker replay from imports.",
+  "build_validation": "The 17 original modules and their prior audits were retained. Lake compiled all 15 additional modules and leanchecker replayed them using compiled imports. The offline Lake build used the stored OpenAI and Mathlib dependencies. The distribution lists all 32 study modules as Lake roots.",
   "all_transitive_dependencies_replayed_from_fresh": false,
-  "verification_utc": "2026-12-18T06:32:46.181103+00:00"
+  "verification_utc": "2026-12-18T13:40:40.524092+00:00",
+  "extension_modules": [
+    "TwinActive",
+    "TwinLocal",
+    "TwinFrame",
+    "TwinHeight",
+    "ElevenCheck",
+    "ElevenPrimePart0",
+    "ElevenPrimePart1",
+    "ElevenPrimePart2",
+    "ElevenPrimePart3",
+    "ElevenPrimePart4",
+    "ElevenPrimePart5",
+    "ElevenPrimePart6",
+    "ElevenPrimes",
+    "ElevenFinite",
+    "Eleven"
+  ],
+  "earlier_record": "v0.1.0/Verification.json",
+  "earlier_archive_sha256": "ca4c9f59ee3f81b286d6a1178f8b8e0a6354acb528d4ac7d404cb0f508885f3c",
+  "eleven_data_sha256": "eb41b35b0a2d969bfe1c1774d3d0213b51044da8fd2deb44c82313dd7149ae34"
 }

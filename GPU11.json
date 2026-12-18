@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "gpu_prime_candidates": 6542,
+  "triples": 65313,
+  "signed_integers": 130626,
+  "witnesses_from_gpu": 127135,
+  "witnesses_from_cpu_fallback": 3491,
+  "cpu_cross_checks": 130626,
+  "distinct_pratt_certificates": 9587,
+  "largest_witness": 9354488604578969658795155777,
+  "domain": "a > b >= 1, gcd(a,b) = 1, 11 <= n < 32, a^n < 2^93"
+}

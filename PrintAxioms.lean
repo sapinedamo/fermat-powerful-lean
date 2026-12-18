@@ -1,3 +1,4 @@
+import Eleven
 import Results
 
 #print FermatCertificates.Powerful
@@ -26,3 +27,19 @@ import Results
 #print axioms FermatStudy.nonWieferich_in_dyadic_progression
 #print axioms FermatStudy.simple_mersenne_nonWieferich
 #print axioms FermatStudy.nonWieferich_of_prime_order
+
+#check @FermatStudy.Twin.height
+#check @FermatStudy.simple_of_eleven_full
+#check @FermatStudy.simple_power_sums_eleven_large
+#check @FermatStudy.BoundedPairs.eleven_below
+#check @FermatStudy.simple_power_sums_eleven
+#check @FermatStudy.theorem_B_b
+#check @FermatStudy.paper_theorem_B_b
+
+#print axioms FermatStudy.Twin.height
+#print axioms FermatStudy.simple_of_eleven_full
+#print axioms FermatStudy.simple_power_sums_eleven_large
+#print axioms FermatStudy.BoundedPairs.eleven_below
+#print axioms FermatStudy.simple_power_sums_eleven
+#print axioms FermatStudy.theorem_B_b
+#print axioms FermatStudy.paper_theorem_B_b
