@@ -2,7 +2,7 @@
 
 **Theorem B(b) from exponent 11.** For every pair of coprime integers $a>b\ge1$ and every $n\ge11$, both $a^n+b^n$ and $a^n-b^n$ have a prime divisor of multiplicity one. This proves the two-base statement in Pineda Montoya's paper without assuming its Gaussian comparison. The argument uses two square roots of a cyclic quotient. It excludes $a^n\ge2^{93}$ analytically, checks 65,313 more triples at $11\le n<32$, and uses the earlier result for the remaining exponents.
 
-**[Download the complete Lean project and certificates](https://github.com/sapinedamo/fermat-powerful-lean/releases/download/v0.2.0/fermat-powerful-lean-v0.2.0.zip)** · [SHA-256](https://github.com/sapinedamo/fermat-powerful-lean/releases/download/v0.2.0/fermat-powerful-lean-v0.2.0.zip.sha256) · [Release notes](https://github.com/sapinedamo/fermat-powerful-lean/releases/tag/v0.2.0)
+**[Download the complete Lean project and certificates](https://github.com/sapinedamo/fermat-powerful-lean/releases/download/v0.2.0/fermat-powerful-lean-v0.2.0.zip)** · [SHA-256](https://github.com/sapinedamo/fermat-powerful-lean/releases/download/v0.2.0/fermat-powerful-lean-v0.2.0.zip.sha256) · [Release notes](https://github.com/sapinedamo/fermat-powerful-lean/releases/tag/v0.2.0) · [Zenodo DOI 10.5281/zenodo.25386476](https://doi.org/10.5281/zenodo.25386476)
 
 [Proof of Theorem B(b)](THEOREM_B.md) · [Final Lean statements](Eleven.lean) · [Checked assumptions](Axioms.txt) · [Verification record](Verification.json)
 
@@ -72,4 +72,4 @@ The Lean proofs of the finite cases check primality using Lucas certificates and
 
 ## Cite
 
-Cite this software together with the original paper or theorem used. [Citation metadata](CITATION.cff) · [Licenses and attribution](NOTICES.md)
+Cite [the archived v0.2.0 release on Zenodo](https://doi.org/10.5281/zenodo.25386476) together with the paper corresponding to the theorem used. [Citation metadata](CITATION.cff) · [Licenses and attribution](NOTICES.md)

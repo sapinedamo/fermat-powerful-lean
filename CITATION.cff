@@ -3,6 +3,7 @@ message: "Cite this Lean formalization together with the paper and certificates 
 type: software
 title: "No Fermat Number Is Powerful: A Lean Formalization"
 version: "0.2.0"
+doi: "10.5281/zenodo.25386476"
 authors:
   - given-names: Santiago
     family-names: Pineda Montoya
