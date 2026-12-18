@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Cite this Lean formalization together with the paper and certificates relevant to the theorem used."
+type: software
+title: "No Fermat Number Is Powerful: A Lean Formalization"
+version: "0.1.0"
+authors:
+  - given-names: Santiago
+    family-names: Pineda Montoya
+    orcid: "https://orcid.org/0000-0001-5736-6634"
+repository-code: "https://github.com/sapinedamo/fermat-powerful-lean"
+abstract: >-
+  Lean 4 proofs that every Fermat number has a prime divisor of multiplicity
+  one, that the powerful terms of 2^n plus or minus one have the two known
+  exact exceptions, and that each sign of a^n plus or minus b^n has a simple
+  prime divisor for coprime positive bases a > b and n >= 32. The proof
+  uses the cyclic spectral theorem in OpenAI's Lean library and the
+  original certificates from Pineda Montoya's R8 deposit.
+keywords:
+  - Fermat numbers
+  - powerful numbers
+  - Lean 4
+  - non-Wieferich primes
+references:
+  - type: unpublished
+    authors:
+      - given-names: Santiago
+        family-names: Pineda Montoya
+    title: "Simple prime divisors of power sums, binary recurrences and consecutive products"
+    year: 2026
+    url: "https://hexagonmath.org/2612.03045v1"
+  - type: data
+    authors:
+      - given-names: Santiago
+        family-names: Pineda Montoya
+    title: "Computational certificates for powerful terms of binary recurrences under the three-radical inequality"
+    year: 2026
+    doi: "10.5281/zenodo.25292957"

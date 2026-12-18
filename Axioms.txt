@@ -1,0 +1,40 @@
+def FermatCertificates.Powerful : ℕ → Prop :=
+fun x => 0 < x ∧ ∀ (p : ℕ), Nat.Prime p → p ∣ x → p ^ 2 ∣ x
+def FermatStudy.simplePart : ℕ → ℕ :=
+fun v => ∏ p ∈ FermatStudy.simplePrimes v, p
+def FermatStudy.BoundedPairs.Both : ℕ → ℕ → ℕ → Prop :=
+fun a b n => FermatStudy.BoundedPairs.HasSimple (a ^ n + b ^ n) ∧ FermatStudy.BoundedPairs.HasSimple (a ^ n - b ^ n)
+FermatStudy.fermat_has_simple_prime : ∀ (j : ℕ), ∃ p, Nat.Prime p ∧ p ∣ j.fermatNumber ∧ ¬p ^ 2 ∣ j.fermatNumber
+FermatStudy.no_powerful_fermat : ∀ (j : ℕ), ¬FermatCertificates.Powerful j.fermatNumber
+@FermatStudy.paper_theorem_A : ∀ {n : ℕ},
+  0 < n →
+    ((FermatCertificates.Powerful (2 ^ n + 1) ↔ n = 3) ∧ (FermatCertificates.Powerful (2 ^ n - 1) ↔ n = 1)) ∧
+      17 / 267 * ↑n * Real.log 2 - 20.58 < Real.log ↑(FermatStudy.simplePart (2 ^ n + 1)) ∧
+        17 / 267 * ↑n * Real.log 2 - 20.58 < Real.log ↑(FermatStudy.simplePart (2 ^ n - 1))
+FermatStudy.F20_simple_part : 2 ^ 72553 < FermatStudy.simplePart (Nat.fermatNumber 20)
+@FermatStudy.simple_power_sums : ∀ {a b n : ℕ},
+  0 < b → b < a → a.Coprime b → 32 ≤ n → FermatStudy.BoundedPairs.Both a b n
+@FermatStudy.ten_full_bound : ∀ {A J C : ℕ},
+  OAI.NumberTheory.Beal.PrimitiveSum A J C →
+    OAI.NumberTheory.Beal.Full 10 A →
+      OAI.NumberTheory.Beal.Full 2 J → OAI.NumberTheory.Beal.Full 3 C → C ≤ A → A < 2 ^ 1051
+FermatStudy.fermat_order_nonWieferich : ∀ (j : ℕ),
+  ∃ p, Nat.Prime p ∧ p ∣ j.fermatNumber ∧ ¬p ^ 2 ∣ j.fermatNumber ∧ orderOf 2 = 2 ^ (j + 1) ∧ ¬p ^ 2 ∣ 2 ^ (p - 1) - 1
+FermatStudy.nonWieferich_in_dyadic_progression : ∀ (m N : ℕ),
+  ∃ p, N < p ∧ Nat.Prime p ∧ 2 ^ m ∣ p - 1 ∧ ¬p ^ 2 ∣ 2 ^ (p - 1) - 1
+@FermatStudy.simple_mersenne_nonWieferich : ∀ {p n : ℕ},
+  Nat.Prime p → 0 < n → p ∣ 2 ^ n - 1 → ¬p ^ 2 ∣ 2 ^ n - 1 → ¬p ^ 2 ∣ 2 ^ (p - 1) - 1
+@FermatStudy.nonWieferich_of_prime_order : ∀ {q : ℕ},
+  Nat.Prime q → ∃ p, Nat.Prime p ∧ orderOf 2 = q ∧ ¬p ^ 2 ∣ 2 ^ (p - 1) - 1
+'FermatStudy.cyclic_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.fermat_has_simple_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.no_powerful_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.binary_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.paper_theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.F20_simple_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.simple_power_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.ten_full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.fermat_order_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.nonWieferich_in_dyadic_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.simple_mersenne_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatStudy.nonWieferich_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]

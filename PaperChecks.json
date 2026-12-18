@@ -1,0 +1,19 @@
+{
+  "plus": {
+    "rows": 1081,
+    "from": 1,
+    "through": 1082,
+    "exception": 3,
+    "distinct_primes": 104,
+    "sha256": "44d315edaf3eff8c95aae6dea3b48b076616ef46d902091fd144589e167f51f2"
+  },
+  "minus": {
+    "rows": 1081,
+    "from": 2,
+    "through": 1082,
+    "exception": null,
+    "distinct_primes": 183,
+    "sha256": "8710bfc20d29e4b5e0db6f2445443fa869dcc03c3daa0272ac879ac9fd928f3e"
+  },
+  "python_flint": "0.8.0"
+}
