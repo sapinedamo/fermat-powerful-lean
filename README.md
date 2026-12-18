@@ -10,14 +10,18 @@
 
 Let $J,A,C$ be positive pairwise coprime integers, one equal to the sum of the other two. In signature $(2,u,v)$ every prime dividing an entry occurs there to multiplicity at least $2,u,v$, respectively. The unit is allowed. The following strict bounds apply to $M=\max(J,A,C)$, whichever entry is the sum.
 
-| Signature | Bound | Theorem in `FermatStudy.FullPairs` |
-| --- | --- | --- |
-| (2,5,6) | $M<2^{1841}$ | `two_five_six` |
-| (2,6,6) | $M<2^{166}$ | `two_six_six` |
-| (2,7,7) | $M<2^{130}$ | `two_seven_seven` |
-| (2,8,8) | $M<2^{113}$ | `two_eight_eight` |
-| (2,9,9) | $M<2^{104}$ | `two_nine_nine` |
-| (2,10,10) | $M<2^{98}$ | `two_ten_ten` |
+| Signature | Previous bound | New bound | Theorem in `FermatStudy.FullPairs` |
+| --- | --- | --- | --- |
+| (2,5,6) | $M<T_3(53.754)$ | **$M<2^{1841}$** | `two_five_six` |
+| (2,6,6) | $M<T_3(53.754)$ | **$M<2^{166}$** | `two_six_six` |
+| (2,7,7) | $M<T_3(53.754)$ | **$M<2^{130}$** | `two_seven_seven` |
+| (2,8,8) | $M<T_3(53.754)$ | **$M<2^{113}$** | `two_eight_eight` |
+| (2,9,9) | $M<T_3(53.754)$ | **$M<2^{104}$** | `two_nine_nine` |
+| (2,10,10) | $M<2^{1052}$ | **$M<2^{98}$** | `two_ten_ten` |
+
+**Previous bounds for the first five rows.** Each of these signatures requires minimum prime multiplicities at least as large as those of $(2,4,5)$, entry by entry. They therefore inherit $M<T_3(53.754)$ from Pineda Montoya's Campana Theorem 3.1 as formalized in Witt ABC Lean v0.3.1, where $T_3(x)=2^{2^{2^x}}$. [Checked Campana bound](https://github.com/sapinedamo/Witt_ABC_Lean/blob/v0.3.1/Logs/CampanaExtraNanoda.txt)
+
+**Previous bound for $(2,10,10)$.** In fermat-powerful-lean v0.2.0, `ten_full_bound` gives $A<2^{1051}$ when $A$ is 10-full, $J$ is 2-full, and $C$ is 3-full with $C\le A$. Choose $A$ to be the larger of the two 10-full entries. Since $M\le A+C\le 2A$, the earlier theorem yields $M<2^{1052}$ in every placement of the sum. [Earlier Lean theorem](https://github.com/sapinedamo/fermat-powerful-lean/blob/v0.2.0/Results.lean)
 
 [Lean proof](FullPairsPlus.lean) · [How the two orientations interact](FULL_PAIRS.md) · [Axiom and replay log](FullPairsCheck.txt) · [General hyperbolic bounds](https://github.com/sapinedamo/Witt_ABC_Lean)
 
